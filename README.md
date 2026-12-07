@@ -1,3 +1,5 @@
+NEVER add new vendors to the evidence without first checking that they are, in fact, actually vendors to MaxGood.work.
+
 # Kanban Zone Skill for Claude Code
 
 ## What It Is
