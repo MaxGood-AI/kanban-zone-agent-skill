@@ -6,8 +6,6 @@ This includes (non-exhaustive): do not run `git config credential.helper`, `git 
 
 Rationale: the user manages their own git credentials via GitHub Desktop and a credential store shared across many concurrent workstreams (local agents, remote agents, IDEs, CLI). Any agent-side credential change cascades destructively across all of those.
 
-NEVER add new vendors to the evidence without first checking that they are, in fact, actually vendors to MaxGood.work.
-
 ---
 
 # Repository Guidelines
